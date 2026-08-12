@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Anna Polova Photography</title>
+  <meta name="description" content="About the photographer and how to get in touch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Anna Polova</a>
+    <nav class="nav" aria-label="Main">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Portfolio</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="price.html">Price</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="studio.html">Studio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="about-grid">
+      <div class="about-photo" role="img" aria-label="Portrait of the photographer"></div>
+      <div class="about-text">
+        <h1 class="page-title">About</h1>
+        <p>Hi, I'm <strong>Anna Polova</strong> — a photographer based in Kyiv, Ukraine. I love capturing
+          honest moments, soft light, and the small details that make a story feel like yours.</p>
+        <p>I work with portraits, weddings, and editorial shoots. Every session is relaxed, unhurried,
+          and built around you. Let's create something you'll want to keep forever.</p>
+      </div>
+    </div>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Get in touch</h2>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-details">
+        <p><a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">@Ann_Polevaya</a></p>
+        <p><a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">@damnitsann</a></p>
+        <p>Kyiv, Ukraine</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Anna Polova. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">Telegram</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

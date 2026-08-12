@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio — Anna Polova Photography</title>
+  <meta name="description" content="Студії для зйомок у Києві. Допомагаю з підбором і бронюванням студії." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Anna Polova</a>
+    <nav class="nav" aria-label="Main">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="price.html">Price</a></li>
+        <li><a href="info.html">Info &amp; Conditions</a></li>
+        <li><a href="studio.html" class="active">Studio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title" style="text-align:center;">Studio</h1>
+    <p class="page-intro" style="text-align:center;margin-inline:auto;">
+      Допомагаю з підбором і бронюванням студії під вашу зйомку — підкажу простір,
+      світло та локацію, що найкраще пасують вашій ідеї.
+    </p>
+
+    <div class="studio-filters" id="studio-filters">
+      <label class="studio-filter">
+        <span>Місто</span>
+        <select id="filter-city"><option value="">Усі міста</option></select>
+      </label>
+      <label class="studio-filter">
+        <span>Район</span>
+        <select id="filter-region"><option value="">Усі райони</option></select>
+      </label>
+    </div>
+
+    <p class="studio-empty" id="studio-empty" hidden>За вибраними фільтрами студій не знайдено.</p>
+
+    <div class="studio-grid" id="studio-grid">
+      <article class="studio-item">
+        <h3>Blackout</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/blackout_rental_studio_kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Pastka</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/pastka_studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Anticastudio</h3>
+        <p class="studio-area">Київ · Шевченківський</p>
+        <a class="studio-link" href="https://www.instagram.com/anticastudio.kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>F11</h3>
+        <p class="studio-area">Київ · Шевченківський</p>
+        <a class="studio-link" href="https://www.instagram.com/f11studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>TT329</h3>
+        <p class="studio-area">Київ · Печерський</p>
+        <a class="studio-link" href="https://www.instagram.com/tt329.studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Loft31</h3>
+        <p class="studio-area">Київ · Подільський</p>
+        <a class="studio-link" href="https://www.instagram.com/loft31" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>In Light</h3>
+        <p class="studio-area">Київ · Голосіївський</p>
+        <a class="studio-link" href="https://www.instagram.com/in.light.studios" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Cobra</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/cobrastudiokyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Brown</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/brownstudio.kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Image</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/imagestudio.kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>193</h3>
+        <p class="studio-area">Київ · Дарницький</p>
+        <a class="studio-link" href="https://www.instagram.com/193photostudio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Space11</h3>
+        <p class="studio-area">Київ · Голосіївський</p>
+        <a class="studio-link" href="https://www.instagram.com/space11.studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Opera7</h3>
+        <p class="studio-area">Київ · Шевченківський</p>
+        <a class="studio-link" href="https://www.instagram.com/opera7.studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Riot</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/riotstudiokyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Pssy</h3>
+        <p class="studio-area">Київ · Дарницький</p>
+        <a class="studio-link" href="https://www.instagram.com/pssy.studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Couple</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/couple.photostudio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>7 Дверей</h3>
+        <p class="studio-area">Київ · Шевченківський</p>
+        <a class="studio-link" href="https://www.instagram.com/7mi.dveri" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Eclectica</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/eclecticastudio.kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>DK</h3>
+        <p class="studio-area">Київ · Голосіївський</p>
+        <a class="studio-link" href="https://www.instagram.com/dk.photo.studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Tepla Room</h3>
+        <p class="studio-area">Київ · Печерський</p>
+        <a class="studio-link" href="https://www.instagram.com/tepla.room" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Natazhu3</h3>
+        <p class="studio-area">Київ · Солом'янський</p>
+        <a class="studio-link" href="https://www.instagram.com/natazhu3_studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Grain Room</h3>
+        <p class="studio-area">Київ · Шевченківський</p>
+        <a class="studio-link" href="https://www.instagram.com/grain_room" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Tysha</h3>
+        <p class="studio-area">Київ · Шевченківський</p>
+        <a class="studio-link" href="https://www.instagram.com/tysha_photo_prostir_kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Daylight</h3>
+        <p class="studio-area">Київ · Печерський</p>
+        <a class="studio-link" href="https://www.instagram.com/daylight.kyiv.studio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Sense</h3>
+        <p class="studio-area">Київ · Подільський</p>
+        <a class="studio-link" href="https://www.instagram.com/sensephotostudio" target="_blank" rel="noopener">Instagram</a>
+      </article>
+      <article class="studio-item">
+        <h3>Martha</h3>
+        <p class="studio-area">Київ · Подільський</p>
+        <a class="studio-link" href="https://www.instagram.com/martha.studio.kyiv" target="_blank" rel="noopener">Instagram</a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Anna Polova. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">Telegram</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

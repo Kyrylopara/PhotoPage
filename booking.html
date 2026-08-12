@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking — Anna Polova Photography</title>
+  <meta name="description" content="Вільні дати та слоти для запису на зйомку до Анни Половой." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Anna Polova</a>
+    <nav class="nav" aria-label="Main">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="booking.html" class="active">Booking</a></li>
+        <li><a href="price.html">Price</a></li>
+        <li><a href="info.html">Info &amp; Conditions</a></li>
+        <li><a href="studio.html">Studio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title" style="text-align:center;">Запис</h1>
+    <p class="page-intro" style="text-align:center;margin-inline:auto;">
+      Оберіть вільну дату в календарі, щоб побачити доступні слоти. Для бронювання
+      напишіть мені в Telegram — підтверджу час і відповім на всі питання.
+    </p>
+
+    <div class="calendar" id="calendar">
+      <div class="cal-head">
+        <button class="cal-nav" id="cal-prev" aria-label="Попередній місяць">‹</button>
+        <h2 class="cal-title" id="cal-title"></h2>
+        <button class="cal-nav" id="cal-next" aria-label="Наступний місяць">›</button>
+      </div>
+      <div class="cal-weekdays" id="cal-weekdays"></div>
+      <div class="cal-grid" id="cal-grid"></div>
+
+      <div class="cal-legend">
+        <span><i class="dot dot-free"></i> є вільні слоти</span>
+        <span><i class="dot dot-busy"></i> зайнято</span>
+      </div>
+    </div>
+
+    <div class="cal-slots" id="cal-slots" hidden>
+      <h3 class="cal-slots-title" id="cal-slots-title"></h3>
+      <div class="cal-slots-list" id="cal-slots-list"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Anna Polova. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">Telegram</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

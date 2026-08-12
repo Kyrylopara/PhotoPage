@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anna Polova — Photography</title>
+  <meta name="description" content="Photography portfolio of Anna Polova — love story & family sessions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Anna Polova</a>
+    <nav class="nav" aria-label="Main">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="price.html">Price</a></li>
+        <li><a href="info.html">Info &amp; Conditions</a></li>
+        <li><a href="studio.html">Studio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / banner. Photos are listed in script.js (heroPhotos) and fade in a slideshow. -->
+    <section class="hero">
+      <div class="hero-slideshow" id="hero-slideshow" role="img" aria-label="Featured photograph"></div>
+      <div class="hero-caption">
+        <p>Photographer · Kyiv, Ukraine</p>
+      </div>
+    </section>
+
+    <!-- Intro + links (no gallery yet — photos to come) -->
+    <section class="page" style="text-align:center;max-width:720px;">
+      <h2 class="section-title">Love story &amp; family sessions</h2>
+      <p class="page-intro" style="margin-inline:auto;">
+        Тепла, спокійна зйомка, побудована навколо вас і вашої історії. Усі вдалі кадри
+        в авторській обробці та готова онлайн-галерея протягом 7 днів.
+      </p>
+      <p style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;">
+        <a class="btn" href="price.html">Прайс</a>
+        <a class="btn" href="info.html" style="background:transparent;color:var(--ink);">Умови</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Anna Polova. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">Telegram</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
