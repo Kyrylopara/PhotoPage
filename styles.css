@@ -516,6 +516,19 @@ a { color: inherit; text-decoration: none; }
 .footer-links a:hover { color: var(--ink); }
 .site-footer p { margin: 0; }
 
+/* Home: Instagram / Telegram stand out — icon + bolder, darker text */
+.home .footer-links { gap: 1.75rem; }
+.home .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+.home .footer-links a:hover { color: var(--muted); }
+.footer-icon { width: 18px; height: 18px; flex: none; }
+
 /* ===== Lightbox ===== */
 .lightbox {
   position: fixed;
