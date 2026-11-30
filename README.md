@@ -4,9 +4,17 @@ A minimalist static photography portfolio — plain HTML/CSS/JS, no build step.
 Inspired by the clean, gallery-style layout of rezepkinavalerie.com.
 
 ## Pages
-- `index.html` — hero banner + portfolio gallery (with click-to-zoom lightbox)
+- `index.html` — main photo + name + Price / Terms buttons; fits one screen (split layout on wide screens)
 - `price.html` — pricing packages
-- `about.html` — bio + contact form
+- `info.html` — booking terms & conditions
+
+## Languages (UA / EN)
+The header has a UA | EN switcher; the choice is remembered between pages.
+- **Ukrainian** text is written directly in the HTML pages.
+- **English** text lives in `i18n.js` (`TRANSLATIONS.en`). Each key there matches a
+  `data-i18n="..."` (element text) or `data-i18n-attr="attr:..."` (attribute) in the HTML.
+- When you add or change a text, update both places.
+- A link can force a language: `price.html?lang=en`.
 
 ## Run locally
 Just open `index.html` in a browser, or serve the folder:

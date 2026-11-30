@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Info &amp; Conditions — Anna Polova Photography</title>
-  <meta name="description" content="Умови бронювання та роботи: передоплата, перенесення, терміни обробки та галерея." />
+  <title data-i18n="info.title">Умови — Anna Polova Photography</title>
+  <meta name="description" content="Умови бронювання та роботи: передоплата, перенесення, терміни обробки та галерея." data-i18n-attr="content:info.description" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -14,41 +14,41 @@
   <header class="site-header">
     <a class="brand" href="index.html">Anna Polova</a>
     <nav class="nav" aria-label="Main">
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Меню" data-i18n-attr="aria-label:nav.menu">
         <span></span><span></span><span></span>
       </button>
       <ul id="nav-links" class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="booking.html">Booking</a></li>
-        <li><a href="price.html">Price</a></li>
-        <li><a href="info.html" class="active">Info &amp; Conditions</a></li>
-        <li><a href="studio.html">Studio</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
+        <li><a href="price.html" data-i18n="nav.price">Прайс</a></li>
+        <li><a href="info.html" class="active" data-i18n="nav.info">Умови</a></li>
       </ul>
+      <div class="lang-switch" role="group" aria-label="Мова / Language">
+        <button type="button" data-lang="uk">UA</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
     </nav>
   </header>
 
   <main class="page">
-    <h1 class="page-title" style="text-align:center;">Умови бронювання та роботи</h1>
+    <h1 class="page-title" style="text-align:center;" data-i18n="info.heading">Умови бронювання та роботи</h1>
 
     <div class="prose">
-      <p class="lead">Щоб забронювати дату, необхідна передоплата 500 грн. Вона є підтвердженням нашої домовленості та не повертається. За потреби зйомку можна перенести один раз, якщо ви попереджаєте мінімум за 24 години.</p>
+      <p class="lead" data-i18n="info.lead">Щоб забронювати дату, необхідна передоплата 100 zł. Вона є підтвердженням нашої домовленості та не повертається. За потреби зйомку можна перенести один раз, якщо ви попереджаєте мінімум за 24 години.</p>
 
-      <h2>Важливі організаційні моменти</h2>
+      <h2 data-i18n="info.important">Важливі організаційні моменти</h2>
       <ul>
-        <li>вхід до локації оплачується окремо (якщо вона платна);</li>
-        <li>трансфер оплачується додатково, якщо зйомка проходить за містом.</li>
+        <li data-i18n="info.studio">оренда фотостудії оплачується окремо;</li>
+        <li data-i18n="info.transfer">трансфер оплачується додатково, якщо зйомка проходить за містом.</li>
       </ul>
 
-      <p>Готові фотографії ви отримуєте протягом 7 робочих днів після зйомки — у кольорокорекції.</p>
+      <p data-i18n="info.delivery">Готові фотографії ви отримуєте протягом 5 робочих днів після зйомки — у кольорокорекції.</p>
 
-      <p>Фото для ретуші ви обираєте самостійно, щоб залишити саме ті кадри, які вам найближчі.</p>
+      <p data-i18n="info.publish">Якщо ви не хочете, щоб ваші фото були опубліковані — просто повідомте мене про це заздалегідь.</p>
 
-      <p>Якщо ви не хочете, щоб ваші фото були опубліковані — просто повідомте мене про це заздалегідь. Також, якщо вам потрібні оригінальні файли, будь ласка, скажіть про це перед зйомкою.</p>
-
-      <p>За бажанням можна замовити більше фото в ретуші або скоротити терміни обробки — це обговорюється індивідуально.</p>
+      <p data-i18n="info.extra">За бажанням можна замовити більше фото в ретуші або скоротити терміни обробки — це обговорюється індивідуально.</p>
 
       <hr class="divider" />
-      <p class="sign-off">Чекатиму на вас ❤️</p>
+      <p class="sign-off" data-i18n="info.signoff">Чекатиму на вас ❤️</p>
 
       <div class="social-icons">
         <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener" aria-label="Instagram">
@@ -68,13 +68,14 @@
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> Anna Polova. All rights reserved.</p>
+    <p>© <span id="year"></span> Anna Polova. <span data-i18n="footer.rights">Усі права захищені.</span></p>
     <p class="footer-links">
       <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">Telegram</a>
     </p>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

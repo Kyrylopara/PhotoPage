@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Прайс — Anna Polova Photography</title>
-  <meta name="description" content="Вартість фотозйомки: парна (Love story) та сімейна (Family session)." />
+  <title data-i18n="price.title">Прайс — Anna Polova Photography</title>
+  <meta name="description" content="Вартість фотозйомки у Варшаві: індивідуальна (Personal shooting) та парна (Love story)." data-i18n-attr="content:price.description" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -14,103 +14,107 @@
   <header class="site-header">
     <a class="brand" href="index.html">Anna Polova</a>
     <nav class="nav" aria-label="Main">
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Меню" data-i18n-attr="aria-label:nav.menu">
         <span></span><span></span><span></span>
       </button>
       <ul id="nav-links" class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="booking.html">Booking</a></li>
-        <li><a href="price.html" class="active">Price</a></li>
-        <li><a href="info.html">Info &amp; Conditions</a></li>
-        <li><a href="studio.html">Studio</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
+        <li><a href="price.html" class="active" data-i18n="nav.price">Прайс</a></li>
+        <li><a href="info.html" data-i18n="nav.info">Умови</a></li>
       </ul>
+      <div class="lang-switch" role="group" aria-label="Мова / Language">
+        <button type="button" data-lang="uk">UA</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
     </nav>
   </header>
 
   <main class="page">
-    <h1 class="page-title">Прайс</h1>
+    <h1 class="page-title" data-i18n="price.heading">Прайс</h1>
     <div class="prose" style="text-align:center;margin-bottom:clamp(2.5rem,6vw,4rem);">
-      <p>Кожна зйомка для мене — це насамперед зустріч із людиною, а не просто робота.</p>
-      <p>Мені важливо, щоб ви почувалися комфортно на кожному етапі: від першого повідомлення до отримання готових фотографій. Я завжди підкажу, допоможу з підготовкою та відповім на всі запитання, щоб процес був легким і зрозумілим 🤍</p>
-      <p>Нижче ви знайдете вартість зйомок та умови співпраці. Якщо жоден із пакетів не підходить під ваш запит — ми завжди можемо обговорити індивідуальний формат.</p>
+      <p data-i18n="price.intro1">Кожна зйомка для мене — це насамперед зустріч із людиною, а не просто робота.</p>
+      <p data-i18n="price.intro2">Мені важливо, щоб ви почувалися комфортно на кожному етапі: від першого повідомлення до отримання готових фотографій. Я завжди підкажу, допоможу з підготовкою та відповім на всі запитання, щоб процес був легким і зрозумілим 🤍</p>
+      <p data-i18n="price.intro3">Нижче ви знайдете вартість зйомок та умови співпраці. Якщо жоден із пакетів не підходить під ваш запит — ми завжди можемо обговорити індивідуальний формат.</p>
     </div>
 
     <div class="price-grid">
       <article class="price-card detailed">
         <h2>Personal shooting</h2>
-        <p class="card-intro">Індивідуальна зйомка</p>
+        <p class="card-intro" data-i18n="price.personal.sub">Індивідуальна зйомка</p>
 
         <div class="price-tiers">
-          <div class="tier"><span class="tier-label">1 година</span><span class="tier-price">2500 грн</span></div>
-          <div class="tier"><span class="tier-label">2 години</span><span class="tier-price">4000 грн</span></div>
+          <div class="tier"><span class="tier-label" data-i18n="price.hour1">1 година</span><span class="tier-price">400 zł</span></div>
+          <div class="tier"><span class="tier-label" data-i18n="price.hour2">2 години</span><span class="tier-price">650 zł</span></div>
         </div>
 
         <ul class="includes">
-          <li>допоможу на всіх етапах підготовки: ідея, локація, образи та реквізит;</li>
-          <li>підкажу з позуванням під час зйомки, якщо у вас немає досвіду;</li>
-          <li>1 або 2 години зйомки;</li>
-          <li>ви отримаєте усі вдалі кадри в авторській обробці та 10–20 в детальній ретуші;</li>
-          <li>готові фото в онлайн-галереї протягом 7 днів.</li>
+          <li data-i18n="price.personal.prep">допоможу на всіх етапах підготовки: ідея, локація, образи та реквізит;</li>
+          <li data-i18n="price.personal.posing">підкажу з позуванням під час зйомки, якщо у вас немає досвіду;</li>
+          <li data-i18n="price.inc.duration">1 або 2 години зйомки;</li>
+          <li data-i18n="price.inc.shots">ви отримаєте 40–80 кадрів в авторській обробці та 15–30 в детальній ретуші;</li>
+          <li data-i18n="price.inc.gallery">готові фото в онлайн-галереї протягом 5 днів;</li>
+          <li data-i18n="price.inc.video">відео-бекстейдж у день зйомки.</li>
         </ul>
 
-        <p class="excludes">У вартість не входять оренда студії, стиліст та візажист.</p>
+        <p class="excludes" data-i18n="price.excludes">У вартість не входять оренда студії, стиліст та візажист.</p>
       </article>
 
       <article class="price-card detailed">
         <h2>Love story</h2>
-        <p class="card-intro">Парна зйомка</p>
+        <p class="card-intro" data-i18n="price.love.sub">Парна зйомка</p>
 
         <div class="price-tiers">
-          <div class="tier"><span class="tier-label">1 година</span><span class="tier-price">3500 грн</span></div>
-          <div class="tier"><span class="tier-label">2 години</span><span class="tier-price">6000 грн</span></div>
+          <div class="tier"><span class="tier-label" data-i18n="price.hour1">1 година</span><span class="tier-price">450 zł</span></div>
+          <div class="tier"><span class="tier-label" data-i18n="price.hour2">2 години</span><span class="tier-price">750 zł</span></div>
         </div>
 
         <ul class="includes">
-          <li>допомога з підготовкою: ідея, локація, образи та деталі;</li>
-          <li>підказки з позуванням та взаємодією між вами;</li>
-          <li>1 або 2 години зйомки;</li>
-          <li>ви отримаєте усі вдалі кадри в авторській обробці та 20–40 в детальній ретуші;</li>
-          <li>готові фото в онлайн-галереї протягом 7 днів.</li>
+          <li data-i18n="price.love.prep">допомога з підготовкою: ідея, локація, образи та деталі;</li>
+          <li data-i18n="price.love.posing">підказки з позуванням та взаємодією між вами;</li>
+          <li data-i18n="price.inc.duration">1 або 2 години зйомки;</li>
+          <li data-i18n="price.inc.shots">ви отримаєте 40–80 кадрів в авторській обробці та 15–30 в детальній ретуші;</li>
+          <li data-i18n="price.inc.gallery">готові фото в онлайн-галереї протягом 5 днів;</li>
+          <li data-i18n="price.inc.video">відео-бекстейдж у день зйомки.</li>
         </ul>
 
-        <p class="excludes">У вартість не входять оренда студії, стиліст та візажист.</p>
-      </article>
-
-      <article class="price-card detailed">
-        <h2>Family session</h2>
-        <p class="card-intro">Я подбаю про все необхідне, щоб зйомка стала теплим та приємним сімейним досвідом:</p>
-
-        <div class="price-tiers">
-          <div class="tier"><span class="tier-label">1 година</span><span class="tier-price">4000 грн</span></div>
-          <div class="tier"><span class="tier-label">2 години</span><span class="tier-price">7000 грн</span></div>
-        </div>
-
-        <ul class="includes">
-          <li>допомога в організації зйомки та підготовці образів для всієї родини;</li>
-          <li>підтримка під час зйомки та допомога з позуванням;</li>
-          <li>1 або 2 години зйомки;</li>
-          <li>усі вдалі кадри в авторській обробці та 20–40 в детальній ретуші;</li>
-          <li>готові фото в онлайн-галереї протягом 7 днів.</li>
-        </ul>
-
-        <p class="excludes">У вартість не входять оренда студії, стиліст та візажист.</p>
+        <p class="excludes" data-i18n="price.excludes">У вартість не входять оренда студії, стиліст та візажист.</p>
       </article>
     </div>
 
-    <p class="page-intro" style="text-align:center;margin:3rem auto 0;">
-      Умови бронювання та роботи — на сторінці
-      <a href="info.html" style="border-bottom:1px solid var(--ink);">Info &amp; Conditions</a>.
-    </p>
+    <!-- 1 vs 2 hours — shared by every package above -->
+    <section class="formats">
+      <h2 class="section-title" data-i18n="price.formats.title">Тривалість зйомки</h2>
+      <div class="price-grid">
+        <article class="price-card detailed">
+          <h2 data-i18n="price.hour1">1 година</h2>
+          <p class="card-intro" data-i18n="price.formats.h1.desc">Ідеально для реалізації зйомки в одній локації та одному настрої з кількома образами.</p>
+          <ul class="includes">
+            <li data-i18n="price.formats.h1.shots">40 кадрів в авторській обробці та 15 в детальній ретуші.</li>
+          </ul>
+        </article>
+
+        <article class="price-card detailed">
+          <h2 data-i18n="price.hour2">2 години</h2>
+          <p class="card-intro" data-i18n="price.formats.h2.desc">Найкомфортніший формат для зйомки кількох різних за настроєм історій зі зміною 3–4 образів та локацій. Раджу тим, хто вперше на фотосесії: у вас буде більше часу, щоб розкритися і відчути себе у кадрі.</p>
+          <ul class="includes">
+            <li data-i18n="price.formats.h2.shots">80 кадрів в авторській обробці та 30 в детальній ретуші.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <p class="page-intro" style="text-align:center;margin:3rem auto 0;" data-i18n="price.termsLink">Умови бронювання та роботи — на сторінці <a href="info.html" style="border-bottom:1px solid var(--ink);">Умови</a>.</p>
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> Anna Polova. All rights reserved.</p>
+    <p>© <span id="year"></span> Anna Polova. <span data-i18n="footer.rights">Усі права захищені.</span></p>
     <p class="footer-links">
       <a href="https://www.instagram.com/damnitsann/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://t.me/Ann_Polevaya" target="_blank" rel="noopener">Telegram</a>
     </p>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
