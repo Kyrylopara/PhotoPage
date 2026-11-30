@@ -17,7 +17,7 @@ const TRANSLATIONS = {
     "index.title": "Anna Polova — Photographer in Warsaw",
     "index.description": "Anna Polova — photographer in Warsaw, Poland. Individual and couple photo sessions.",
     "home.heroAlt": "Featured photograph",
-    "home.caption": "Photographer · Warsaw, Poland",
+    "home.caption": "Photographer / Warsaw",
     "home.price": "Price",
     "home.info": "Terms",
 

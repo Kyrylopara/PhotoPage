@@ -177,15 +177,57 @@ a { color: inherit; text-decoration: none; }
   flex-wrap: wrap;
 }
 .home-intro { display: none; } /* phones: the caption sits on the photo instead */
-
-/* Wide screens: photo on the left half, name + caption + buttons on the right */
-@media (min-width: 721px) {
-  .home main { flex-direction: row; }
-  .home .hero { flex: 0 0 50%; }
-  .home .hero-img { object-position: 65% 10%; }
-  .home .hero-caption { display: none; }
+/* Phones: caption + buttons sit on the bottom of the photo, buttons as frosted glass */
+@media (max-width: 720px) {
+  .home-intro { display: block; text-align: center; margin-bottom: 1rem; }
+  .home-intro h1 { display: none; } /* the name is already in the header */
+  .home-intro p {
+    margin: 0;
+    color: #fff;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+  }
+  .home main { position: relative; }
+  /* raise the photo a little: the image box starts 6% above the frame (the photo fills the
+     phone screen by height, so it can only move up by growing slightly) */
+  .home .hero-img { top: -6%; height: 106%; object-position: 65% 0; }
   .home-actions {
-    flex: 1;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 4.5rem var(--pad) clamp(0.9rem, 2.5vh, 1.25rem);
+    /* soft shade at the bottom of the photo so the white buttons always read */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0));
+  }
+  .home-buttons .btn {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.8);
+    color: #fff;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .home-buttons .btn:hover { background: rgba(255, 255, 255, 0.9); color: var(--ink); }
+}
+
+/* Wide screens: the photo runs the full height of the left half (no footer under it);
+   name + caption + buttons and the footer share the right half */
+@media (min-width: 721px) {
+  .home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+  .home .site-header { grid-column: 1 / -1; }
+  .home main { display: contents; }
+  .home .hero { grid-column: 1; grid-row: 2 / 4; }
+  .home .site-footer { grid-column: 2; grid-row: 3; }
+  .home .hero-img { object-position: 65% 22%; } /* photo raised a little */
+  .home-actions {
+    grid-column: 2;
+    grid-row: 2;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -452,6 +494,8 @@ a { color: inherit; text-decoration: none; }
   transition: background 0.2s ease, color 0.2s ease;
 }
 .btn:hover { background: transparent; color: var(--ink); }
+.btn-outline { background: transparent; color: var(--ink); }
+.btn-outline:hover { background: var(--ink); color: #fff; }
 
 /* ===== About ===== */
 .about-grid {
@@ -559,6 +603,8 @@ a { color: inherit; text-decoration: none; }
 
 /* ===== Responsive ===== */
 @media (max-width: 720px) {
+  .site-header { padding: 0.7rem var(--pad); } /* thinner bar on phones: more room for the photo */
+  .brand { font-size: 1.3rem; }
   .nav-toggle { display: flex; }
   .lang-switch { order: -1; } /* stays visible next to the menu button */
   .lang-switch button:last-child { padding-right: 0.55rem; }
